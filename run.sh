@@ -1,0 +1,3 @@
+java -XX:+UnlockDiagnosticVMOptions -XX:+DebugNonSafepoints -cp .:async-profiler-4.0.jar -agentpath:libasyncProfiler-ij.dylib=start,jfr,event=wall,interval=10ms,alloc=512k,cstack=no,file=main-agent-ij.jfr Main.java
+java -XX:+UnlockDiagnosticVMOptions -XX:+DebugNonSafepoints -cp .:async-profiler-4.0.jar -agentpath:libasyncProfiler-repo.dylib=start,jfr,event=wall,interval=10ms,alloc=512k,cstack=no,file=main-agent-repo.jfr Main.java
+java -XX:+UnlockDiagnosticVMOptions -XX:+DebugNonSafepoints -cp .:async-profiler-4.0.jar Main.java
